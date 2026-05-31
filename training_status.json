@@ -1,0 +1,1 @@
+{"status": "training", "epoch": 9, "total_epochs": 10, "g_loss": 5.8302, "d_loss": 0.6589, "g_gan": 0.9127, "g_l1": 0.0492, "timestamp": 1779382761.8200357}
